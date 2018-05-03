@@ -1,4 +1,4 @@
-Hiện nay có rất nhiều chị em áp dụng phương pháp bắn laser trị tàn nhang. Đây là cách trị tàn nhang trên da mặt hiện đại tuy nhiên sau quá trình bắn laser không phải chị em nào có làn da đẹp như mong muốn do chưa biết cách chăm sóc da sau khi bắn laser đúng cách. Dưới đây là một vài gợi ý để giúp bạn chăm sóc tốt làn da mình trong thời kỳ này. 
+Hiện nay có rất nhiều chị em áp dụng phương pháp bắn laser trị tàn nhang. Đây là cách trị tàn nhang trên da mặt hiện đại tuy nhiên sau quá trình bắn laser không phải chị em nào có làn da đẹp như mong muốn do chưa biết cách chăm sóc da sau khi bắn laser đúng cách. Dưới đây là một vài gợi ý để giúp bạn chăm sóc tốt làn da mình trong thời kỳ này. Phương pháp này sẽ an toàn hơn cách [trị tàn nhang bằng sữa ong chúa](https://github.com/tritannhangnamda/tan-nhang/wiki/C%C3%A1ch-tr%E1%BB%8B-t%C3%A0n-nhang-b%E1%BA%B1ng-s%E1%BB%AFa-ong-ch%C3%BAa-%C4%91%C6%A1n-gi%E1%BA%A3n-t%E1%BA%A1i-nh%C3%A0)
 Một vài  cách chăm sóc da sau khi bằng laser trị tàn nhang các bạn cần biết như: 
 # Tránh tiếp xúc trước tiếp dưới ánh nắng mặt trời
 Các bạn cần biết trong ánh nắng có nhiều tia UV - Đây là nguyên nhân hàng dầu dẫn tới tế bào da tích tụ sắc tố melanin quá mức và làm sản sinh các các chấm tàn nhang sậm màu trên da mặt. Đặc biệt khi làn da đã trải quả ánh sáng laser nó sẽ rất yếu ớt và cần thời gian để phục hồi. 
@@ -19,5 +19,5 @@ Thoa kem dưỡng da hàng ngày sẽ bạn tạo hàng rào bảo vệ tế bà
 
 Sử dụng kem dưỡng ẩm tương cường phục hồi da
 # Xây dựng những thói quen tốt cho da
-Thức khuya, tiếp xúc nhiều với máy tính,... là những thói quen vô cùng xấu có ảnh hưởng tới tới làn da. Để giúp da sau khi bắn laser trị tàn nhang nhanh chóng mang lại hiệu quả làm đẹp các bạn cần hạn chế những thói quen đó bên cạnh đó cần giữ cho mình một tâm lý thoải mái, hạn chế ngủ muộn, stress,...
-Trên đây là một vài gợi ý cần thiết cho việc chăm sóc da sa khi bắng laser trị tàn nhang, áp dụng đúng với những điều trên đây sẽ là một bí quyết để giúp bạn sở hữu một làn da sáng khỏe, rạng rỡ.
+Thức khuya, tiếp xúc nhiều với máy tính,... là những thói quen vô cùng xấu có ảnh hưởng tới tới làn da. Để giúp da sau khi bắn laser trị tàn nhang lâu năm nhanh chóng mang lại hiệu quả làm đẹp các bạn cần hạn chế những thói quen đó bên cạnh đó cần giữ cho mình một tâm lý thoải mái, hạn chế ngủ muộn, stress,...
+Trên đây là một vài gợi ý cần thiết cho việc chăm sóc da sa khi bắng laser trị tàn nhang, áp dụng đúng với những điều trên đây sẽ là một bí quyết để giúp bạn sở hữu một làn da sáng khỏe, rạng rỡ. Xem thêm về bệnh tàn nhang lâu năm [https://www.pinterest.com/tritannhangnamda/tan-nhang](https://www.pinterest.com/tritannhangnamda/tan-nhang/)
