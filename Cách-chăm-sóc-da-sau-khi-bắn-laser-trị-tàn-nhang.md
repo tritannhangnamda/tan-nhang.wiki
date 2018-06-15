@@ -20,4 +20,5 @@ Thoa kem dưỡng da hàng ngày sẽ bạn tạo hàng rào bảo vệ tế bà
 Sử dụng kem dưỡng ẩm tương cường phục hồi da
 # Xây dựng những thói quen tốt cho da
 Thức khuya, tiếp xúc nhiều với máy tính,... là những thói quen vô cùng xấu có ảnh hưởng tới tới làn da. Để giúp da sau khi bắn laser trị tàn nhang lâu năm nhanh chóng mang lại hiệu quả làm đẹp các bạn cần hạn chế những thói quen đó bên cạnh đó cần giữ cho mình một tâm lý thoải mái, hạn chế ngủ muộn, stress,...
-Trên đây là một vài gợi ý cần thiết cho việc chăm sóc da sa khi bắng laser trị tàn nhang, áp dụng đúng với những điều trên đây sẽ là một bí quyết để giúp bạn sở hữu một làn da sáng khỏe, rạng rỡ. Xem thêm về bệnh tàn nhang lâu năm [https://www.pinterest.com/tritannhangnamda/tan-nhang](https://www.pinterest.com/tritannhangnamda/tan-nhang/)
+Trên đây là một vài gợi ý cần thiết cho việc chăm sóc da sa khi bắng laser trị tàn nhang, áp dụng đúng với những điều trên đây sẽ là một bí quyết để giúp bạn sở hữu một làn da sáng khỏe, rạng rỡ. Xem thêm về [khám chữa bệnh](https://khambenh.org) tại nhà
+
